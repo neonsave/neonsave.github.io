@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Save · Presentes pra quem joga</title>
+<meta name="description" content="Catálogo curado da Neon Save: setup e presentes de Natal pra quem vai jogar GTA VI no PS5 ou Xbox. Links de afiliado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* Mesma identidade do index.html: noite #080712, magenta #FF2E9A, ciano #22E4FF, Anton + Inter.
+   Catálogo em coluna única de celular, separado por categoria, filtro PS5/Xbox no topo. */
+:root{color-scheme:dark;--bg:#080712;--card:#16142c;--line:#322e5a;--ink:#f5f5fa;--mute:#9694af;--mag:#FF2E9A;--cya:#22E4FF}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;z-index:-1;
+ background:radial-gradient(60% 40% at 85% 0%,#4a0c3f 0,transparent 70%),radial-gradient(60% 40% at 0% 100%,#06344a 0,transparent 70%),
+ repeating-linear-gradient(0deg,#121027 0 1px,transparent 1px 54px),repeating-linear-gradient(90deg,#121027 0 1px,transparent 1px 54px),var(--bg)}
+main{max-width:560px;margin:0 auto;padding:28px 18px 32px}
+.back{display:inline-block;color:var(--cya);text-decoration:none;font-weight:700;font-size:14px}
+.sign{text-align:center;padding:18px 0 4px}
+.sign h1{font:400 clamp(40px,12vw,64px)/1 Anton,Impact,sans-serif;margin:0;letter-spacing:.5px}
+.sign h1 span{color:var(--mag);text-shadow:0 0 6px var(--mag),0 0 22px var(--mag),0 0 44px #ff2e9a88}
+.sign p{margin:10px 0 0;color:var(--cya);font-weight:800;font-size:14px}
+.note{background:#0d0b1e;border:1px solid var(--line);border-radius:14px;padding:12px 14px;color:var(--mute);font-size:13px;margin:18px 0 6px}
+.note b{color:var(--ink)}
+.filter{display:flex;gap:8px;justify-content:center;margin:18px 0 4px;flex-wrap:wrap}
+.filter button{font:700 14px Inter,sans-serif;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer}
+.filter button[aria-pressed=true]{border-color:var(--mag);box-shadow:0 0 14px #ff2e9a40}
+h2{font:400 22px/1.1 Anton,Impact,sans-serif;margin:28px 0 4px;letter-spacing:.3px}
+.why{color:var(--mute);font-size:13px;margin:0 0 12px}
+.links{display:grid;gap:12px}
+.links a{display:flex;align-items:center;gap:14px;min-height:64px;padding:14px 16px;background:var(--card);border:2px solid var(--line);border-radius:18px;color:var(--ink);text-decoration:none;transition:border-color .15s,transform .15s}
+.links a:hover,.links a:focus-visible{border-color:var(--cya);outline:none;transform:translateY(-1px)}
+.links a.top{border-color:var(--mag);box-shadow:0 0 18px #ff2e9a40}
+.ico{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:#0d0b1e;border:1px solid var(--line)}
+.ico svg{width:22px;height:22px;stroke:var(--cya);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.top .ico svg{stroke:var(--mag)}
+.t{display:block;font-weight:800;font-size:16px;line-height:1.25}
+.d{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.tags{display:block;margin-top:4px;font-size:11px;font-weight:800;letter-spacing:.4px;color:var(--cya)}
+.shop{margin-left:auto;flex:none;font-size:12px;font-weight:700;color:var(--mute);white-space:nowrap}
+.hide{display:none!important}
+footer{margin-top:30px;color:var(--mute);font-size:13px;text-align:center;line-height:1.5}
+footer a{color:var(--cya)}
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="./">← Neon Save</a>
+  <header class="sign">
+    <h1>PRESENTE PRA <span>QUEM JOGA</span></h1>
+    <p>Setup de GTA VI no PS5 e Xbox, sem erro</p>
+  </header>
+
+  <div class="note"><b>Como a gente escolhe:</b> só produto original de loja oficial ou vendido pela própria loja, com homologação da Anatel quando é sem fio. Não colocamos preço aqui porque ele muda todo dia: <b>confere na loja antes de fechar</b>.</div>
+
+  <div class="filter" role="group" aria-label="Filtrar por console">
+    <button type="button" data-f="all" aria-pressed="true">Tudo</button>
+    <button type="button" data-f="ps5" aria-pressed="false">PS5</button>
+    <button type="button" data-f="xbox" aria-pressed="false">Xbox</button>
+  </div>
+
+  <div id="catalogo"></div>
+
+  <footer>
+    <p>Como Associado Amazon, a Neon Save ganha com compras qualificadas. Os links do Mercado Livre também são de afiliado: podemos ganhar comissão, sem custo extra pra você.</p>
+    <p>Preços, estoque e prazo de entrega mudam: confira na loja antes de fechar. Prefira "vendido e entregue por" Amazon ou loja oficial.</p>
+    <p>Conteúdo independente e não oficial. Não afiliado à Rockstar Games, Take-Two, Sony ou Microsoft.</p>
+  </footer>
+</main>
+<script>
+{
+const I={
+ game:'<path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><rect x="2" y="6" width="20" height="12" rx="5"/>',
+ pad:'<path d="M7 14a3 3 0 1 1 0-6h10a3 3 0 1 1 0 6"/><path d="M9 11h.01M15 11h.01"/>',
+ ssd:'<rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 11h6M17 11h.01"/>',
+ cool:'<path d="M12 3v18M5 7l14 10M19 7L5 17"/>',
+ box:'<path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/>',
+ bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+ head:'<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>',
+ card:'<rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/>'
+};
+const A=asin=>`https://www.amazon.com.br/dp/${asin}?tag=neonsave-20`;
+/* p: 'ps5' | 'xbox' | 'ambos'. u vazio = item escondido até o link de afiliado ser gerado (Mercado Livre). */
+const cats=[
+ {h:'O jogo (e o console)',w:'O presente óbvio. Versão de caixa vem só com código, sem disco.',it:[
+  {t:'GTA VI · PS5 (código na caixa)',d:'Versão de caixa, vem com código',s:'Amazon',u:A('B0H6KT2RWH'),i:'game',p:'ps5',top:1},
+  {t:'GTA VI · Xbox Series X|S',d:'Versão de caixa da Amazon',s:'Amazon',u:A('B0H6KSY3G2'),i:'game',p:'xbox'},
+  {t:'PS5 Slim Digital + GTA VI',d:'Pra quem ainda não tem console',s:'Amazon',u:A('B0H6LVH152'),i:'box',p:'ps5'},
+ ]},
+ {h:'Controle e bateria',w:'Controle extra é o presente que mais acerta: dá pra jogar a dois e nunca fica sem carga.',it:[
+  {t:'Controle DualSense PS5',d:'Oficial Sony, loja oficial PlayStation',s:'Mercado Livre',u:'https://meli.la/1UXc5Rm',i:'pad',p:'ps5'},
+  {t:'Base de carregamento DualSense',d:'Oficial Sony, carrega 2 controles',s:'Amazon',u:A('B08FC6Y4VG'),i:'bolt',p:'ps5'},
+  {t:'Controle sem fio Xbox',d:'Oficial Microsoft, preto',s:'Amazon',u:A('B0C3H4VP2V'),i:'pad',p:'xbox'},
+  {t:'Bateria recarregável Xbox + cabo USB-C',d:'Oficial Microsoft, adeus pilha',s:'Amazon',u:A('B08DFB4889'),i:'bolt',p:'xbox'},
+  {t:'Controle Xbox Carbon Black (ML)',d:'Oficial Microsoft, loja oficial no Mercado Livre',s:'Mercado Livre',u:'',i:'pad',p:'xbox'}, // ML-3: gerar link de MLB16268160
+ ]},
+ {h:'Espaço pro GTA VI',w:'O jogo é grande e o SSD do console enche rápido. No PS5, SSD NVMe Gen4 com dissipador.',it:[
+  {t:'SSD 1TB pro PS5',d:'Custo-benefício, passa dos 5.500 MB/s',s:'Amazon',u:A('B0DBR3DZWG'),i:'ssd',p:'ps5'},
+  {t:'Dissipador do SSD (PS5)',d:'O SSD acima precisa de um',s:'Amazon',u:A('B09HSQQWCL'),i:'cool',p:'ps5'},
+  {t:'SSD premium com dissipador',d:'7.400 MB/s, já vem pronto',s:'Mercado Livre',u:'https://meli.la/1P8guRc',i:'ssd',p:'ps5'},
+  {t:'Cartão de expansão Xbox 1TB',d:'Seagate oficial pra Series X|S',s:'Amazon',u:A('B08PH3WTCQ'),i:'ssd',p:'xbox'},
+ ]},
+ {h:'Som',w:'Headset muda o jogo à noite (e salva a paz da casa).',it:[
+  {t:'Headset HyperX Cloud Stinger 2 Core',d:'Com fio, versão PlayStation, leve',s:'Amazon',u:A('B0BDGMNF6V'),i:'head',p:'ambos'},
+  {t:'Headset sem fio Pulse Elite',d:'Oficial Sony, loja oficial PlayStation',s:'Mercado Livre',u:'',i:'head',p:'ps5'}, // ML-4: gerar link de MLB46018907
+ ]},
+ {h:'Presente sem errar o gosto',w:'Não sabe o que a pessoa quer? Crédito na loja do console.',it:[
+  {t:'Gift card PlayStation Store',d:'Código digital, escolhe o valor',s:'Amazon',u:'https://www.amazon.com.br/s?k=gift+card+digital+playstation+store&tag=neonsave-20',i:'card',p:'ps5'},
+  {t:'Xbox Game Pass Ultimate · 3 meses',d:'Código digital oficial',s:'Amazon',u:A('B0BVZG9ZXP'),i:'card',p:'xbox'},
+ ]}
+];
+const tag={ps5:'PS5',xbox:'XBOX',ambos:'PS5 · XBOX'};
+const card=o=>`<a href="${o.u}" target="_blank" rel="noopener sponsored nofollow" data-p="${o.p}"${o.top?' class="top"':''}><span class="ico"><svg viewBox="0 0 24 24">${I[o.i]}</svg></span><span><span class="t">${o.t}</span><span class="d">${o.d}</span><span class="tags">${tag[o.p]}</span></span><span class="shop">${o.s}</span></a>`;
+const root=document.getElementById('catalogo');
+root.innerHTML=cats.map(c=>{const it=c.it.filter(o=>o.u);return it.length?`<section><h2>${c.h}</h2><p class="why">${c.w}</p><nav class="links">${it.map(card).join('')}</nav></section>`:''}).join('');
+const btns=[...document.querySelectorAll('.filter button')];
+btns.forEach(b=>b.onclick=()=>{
+ const f=b.dataset.f;btns.forEach(x=>x.setAttribute('aria-pressed',x===b));
+ root.querySelectorAll('a[data-p]').forEach(a=>a.classList.toggle('hide',f!=='all'&&a.dataset.p!==f&&a.dataset.p!=='ambos'));
+ root.querySelectorAll('section').forEach(s=>s.classList.toggle('hide',!s.querySelector('a:not(.hide)')));
+});
+}
+</script>
+</body>
+</html>
